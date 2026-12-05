@@ -4,7 +4,7 @@
 Скрипты «Врат Балдура» и «Атласа Торила» сложены по модулям; новые команды без жёстких путей:
 `lint`, `vdiff`, `brew-meta`, `links`. Формат выгрузки — `docs/SCHEMA.md`.
 
-## Шаг 2 — Aurora (Neverwinter Nights) как первый модуль по SCHEMA
+## Шаг 2 — Aurora (Neverwinter Nights) как первый модуль по SCHEMA (NWN1 EE — сделано 05.12.2026; иконки и NWN2 — впереди)
 Пишется в проекте «Новелизация Невервинтер»: `advkit/extract/aurora` (KEY/BIF, ERF, TLK V3.0, GFF;
 иконки TGA/PLT/DDS). Выход — по `docs/SCHEMA.md`.
 

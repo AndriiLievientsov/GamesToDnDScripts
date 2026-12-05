@@ -7,10 +7,14 @@ CMDS = {
     'lint':       ('advkit.check.lint_book', 'линтер текста: пометки, отсылки к игре, «не писать», флаги'),
     'brewcheck':  ('advkit.check.brewcheck', 'брю → локальный рендер (нужен advkit/hb + node)'),
     'move-rows':  ('advkit.check.mvrow', 'перенести строки таблицы между страницами брю'),
+    'aurora-extract': ('advkit.extract.aurora.extract_nwn1', 'выгрузка NWN1 (OC/SoU/HotU): диалоги, журнал, предметы, существа, области; RU по strref'),
+    'aurora-extras':  ('advkit.extract.aurora.extras_nwn1', 'NWN1: концовки, экраны глав, премиум-модули, где лежат иконки'),
+    'aurora-schema':  ('advkit.extract.aurora.to_schema', 'готовая выгрузка Aurora → meta.json, items/creatures/areas/names.tsv, summary.md'),
+    'names-check':    ('advkit.extract.aurora.names_check', 'имена в русском TLK: варианты, согласованность, сверка с глоссарием'),
 }
 def main():
     if len(sys.argv) < 2 or sys.argv[1] not in CMDS:
-        print('Команды advkit:'); [print(f'  {k:11s} {v[1]}') for k, v in CMDS.items()]
+        print('Команды advkit:'); [print(f'  {k:15s} {v[1]}') for k, v in CMDS.items()]
         print('\nОстальные инструменты — модулями: python -m advkit.extract.infinity.run_all и т. д. (см. README).'); return
     mod = CMDS[sys.argv[1]][0]; sys.argv = [mod] + sys.argv[2:]
     runpy.run_module(mod, run_name='__main__')

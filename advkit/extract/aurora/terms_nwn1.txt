@@ -1,0 +1,127 @@
+# Ключевые имена NWN1 для глоссария (EN по файлам игры). Колонка 2 — где встречается.
+Neverwinter	общее
+Waterdeep	общее
+Undermountain	HotU
+Sword Coast	общее
+Luskan	OC
+Faerun	общее
+Toril	общее
+Harpers	общее
+Lords' Alliance	общее
+Helm	боги
+Tyr	боги
+Cyric	боги
+Lolth	боги
+Ao	боги
+Lathander	боги
+Khelben Arunsun	общее
+Elminster	общее
+Aribeth	OC/HotU
+Aribeth de Tylmarande	OC/HotU
+Fenthick	OC
+Fenthick Moss	OC
+Desther	OC
+Desther Indelayne	OC
+Nasher	OC
+Lord Nasher	OC
+Nasher Alagondar	OC
+Aarin Gend	OC
+Maugrim	OC
+Maugrim Korothir	OC
+Morag	OC
+Haedraline	OC
+Old Ones	OC
+Creator Race	OC
+Source Stone	OC
+Words of Power	OC
+Word of Power	OC
+Wailing Death	OC
+Waterdhavian creatures	OC
+Helm's Hold	OC
+Beggar's Nest	OC
+Blacklake	OC
+Peninsula	OC
+City Core	OC
+Moonstone Mask	OC
+Cloaktower	OC
+Hall of Justice	OC
+Castle Never	OC
+Never's Tomb	OC
+Academy	OC
+Pavel	OC
+Port Llast	OC
+Charwood	OC
+Neverwinter Wood	OC
+Neverwinter Woods	OC
+Green Griffon	OC
+Host Tower	OC
+Host Tower of the Arcane	OC
+Illusk	OC
+Kurth	OC
+Baram	OC
+High Captains	OC
+Beorunna's Well	OC
+Fort Ilkard	OC
+Elk Tribe	OC
+Uthgardt	OC
+Zokan Thunderer	OC
+Damas	OC
+Coldwood	OC
+Moonwood	OC
+Spine of the World	OC
+Klauth	OC
+Gorgotha	OC
+Akulatraxas	OC
+Chaohinon	OC
+Belial	OC
+Karlat	OC
+Sharwyn	наёмники
+Tomi Undergallows	наёмники
+Tomi	наёмники
+Daelan Red Tiger	наёмники
+Daelan	наёмники
+Linu La'neral	наёмники
+Linu	наёмники
+Grimgnaw	наёмники
+Boddyknock Glinckle	наёмники
+Boddyknock	наёмники
+Drogan	SoU
+Drogan Droganson	SoU
+Hilltop	SoU
+Silver Marches	SoU
+Deekin	SoU/HotU
+Deekin Scalesinger	SoU/HotU
+Dorna Trapspringer	SoU
+Dorna	SoU
+Xanos Messarmos	SoU
+Xanos	SoU
+Tymofarrar	SoU
+Anauroch	SoU
+Undrentide	SoU
+Heurodis	SoU
+Mythallar	SoU
+Netheril	SoU
+Karsus	SoU
+Shadovar	SoU
+Ayala	SoU
+Garrick	SoU
+Yawning Portal	HotU
+Durnan	HotU
+Halaster	HotU
+Valsharess	HotU
+Seer	HotU
+Lith My'athar	HotU
+Valen Shadowbreath	HotU
+Valen	HotU
+Nathyrra	HotU
+Mephistopheles	HotU
+Cania	HotU
+Reaper	HotU
+Hecugoth	HotU
+Sleeping Man	HotU
+Knower of Names	HotU
+Knower of Places	HotU
+Underdark	HotU
+Nine Hells	HotU
+Zorvak'Mur	HotU
+Imloth	HotU
