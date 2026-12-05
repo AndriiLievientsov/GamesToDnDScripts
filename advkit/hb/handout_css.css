@@ -1,0 +1,19 @@
+.page{width:210mm;height:296.8mm;}
+.page:has(.titlePage){columns:1;padding-top:1.1cm;}
+.page:has(.titlePage)::after{display:none;}
+.page:has(.titlePage) h1{text-align:center;font-size:0.95cm;margin:0;column-span:none;}
+.page:has(.titlePage) .tsub{text-align:center;font-style:italic;margin:0.1cm 0 0.3cm;}
+.page .credits{font-size:0.36cm;line-height:1.35;}
+.page .credits .fcp{font-size:0.26cm;font-style:italic;margin-top:0.14cm;}
+.page:has(.letters){columns:1;}
+.page .letters h3{margin:0.2cm 0 0.1cm;}
+.page .letter{border:1px solid #c9ad6a;background:#fbf4e3;padding:0.4cm 0.5cm;margin:0 0 0.35cm;font-size:0.38cm;line-height:1.38;font-style:italic;box-shadow:0 0 6px #d8c9a3;}
+.page .letter p{margin:0 0 0.15cm;text-indent:0;}
+.page .lsrc{font-size:0.26cm;color:#7a5a3a;margin:0 0 0.05cm;}
+.page:has(.cards){padding:0.6cm 1.05cm;}
+.page:has(.cards) .footnote,.page:has(.cards) .pageNumber{display:none;}
+.page .cards{column-span:all;display:grid;grid-template-columns:repeat(3,63mm);grid-auto-rows:88mm;margin:0;}
+.page .card{box-sizing:border-box;border:0.5px dashed #9a9a9a;padding:0.35cm 0.38cm;overflow:hidden;display:flex;flex-direction:column;justify-content:center;font-size:0.34cm;line-height:1.3;text-align:center;}
+.page .card h5{font-size:0.4cm;color:#58180D;margin:0 0 0.25cm;border-bottom:2px solid #C9AD6A;padding-bottom:0.08cm;}
+.page .card p{margin:0;text-indent:0;font-style:italic;}
+.page .card.long{font-size:0.27cm;line-height:1.22;text-align:left;}

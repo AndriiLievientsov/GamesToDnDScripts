@@ -1,0 +1,16 @@
+@font-face{font-family:'BookInsanityRemake';font-style:normal;font-weight:normal;src:local('Liberation Serif');unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:'BookInsanityRemake';font-style:normal;font-weight:bold;src:local('Liberation Serif Bold');unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:'BookInsanityRemake';font-style:italic;font-weight:normal;src:local('Liberation Serif Italic');unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:'BookInsanityRemake';font-style:italic;font-weight:bold;src:local('Liberation Serif Bold Italic');unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:'ScalySansRemake';font-style:normal;font-weight:normal;src:local('Liberation Serif');unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:'ScalySansRemake';font-style:normal;font-weight:bold;src:local('Liberation Serif Bold');unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:'ScalySansRemake';font-style:italic;font-weight:normal;src:local('Liberation Serif Italic');unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:'ScalySansRemake';font-style:italic;font-weight:bold;src:local('Liberation Serif Bold Italic');unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:'ScalySansSmallCapsRemake';src:local('Liberation Serif');unicode-range:U+0400-04FF}
+@font-face{font-family:'MrEavesRemake';src:local('Liberation Serif');unicode-range:U+0400-04FF}
+@font-face{font-family:'NodestoCapsCondensed';src:local('Liberation Serif Bold');unicode-range:U+0400-04FF}
+@font-face{font-family:'SolberaImitationRemake';src:local('Liberation Serif');unicode-range:U+0400-04FF}
+@font-face{font-family:'Overpass';src:local('Liberation Serif');unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:'NodestoCapsWide';src:local('Liberation Serif Bold');unicode-range:U+0400-04FF}
+.pages > .page{width:210mm !important;height:296.8mm !important}
+.page .wide table{width:100%}
