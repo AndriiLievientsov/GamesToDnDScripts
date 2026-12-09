@@ -12,7 +12,7 @@ from .brew import parse
 
 DEFAULT_STYLE = ('fantasy tabletop roleplaying adventure book illustration, hand-painted digital painting, '
                  'visible painterly brushwork, muted earthy palette with warm parchment tones, '
-                 'soft dramatic lighting, atmospheric depth, highly detailed, no text, no lettering, no watermark')
+                 'soft dramatic lighting, atmospheric depth, highly detailed, unsigned, no text, no lettering, no signature, no watermark, clean empty corners')
 
 
 def main(argv=None):

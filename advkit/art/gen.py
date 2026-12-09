@@ -43,9 +43,14 @@ def workflow(prompt, negative, w, h, seed, a):
         '7': {'class_type': 'VAEDecode', 'inputs': {'samples': ['6', 0], 'vae': ['1', 2]}},
     }
     last = '7'
+    if a.trim > 0:                          # срезать поля: Flux любит рисовать «подписи» в углах
+        cw, ch = int(w * (1 - 2 * a.trim)) // 8 * 8, int(h * (1 - 2 * a.trim)) // 8 * 8
+        wf['12'] = {'class_type': 'ImageCrop', 'inputs': {'image': ['7', 0], 'width': cw, 'height': ch,
+                                                          'x': (w - cw) // 2, 'y': (h - ch) // 2}}
+        last = '12'
     if not a.no_upscale:
         wf['8'] = {'class_type': 'UpscaleModelLoader', 'inputs': {'model_name': a.upscale}}
-        wf['9'] = {'class_type': 'ImageUpscaleWithModel', 'inputs': {'upscale_model': ['8', 0], 'image': ['7', 0]}}
+        wf['9'] = {'class_type': 'ImageUpscaleWithModel', 'inputs': {'upscale_model': ['8', 0], 'image': [last, 0]}}
         wf['10'] = {'class_type': 'ImageScaleBy', 'inputs': {'image': ['9', 0], 'upscale_method': 'lanczos',
                                                              'scale_by': 0.5}}   # 4x → итог 2x
         last = '10'
@@ -102,6 +107,8 @@ def main(argv=None):
     ap.add_argument('--upscale', default='4x-UltraSharp.safetensors'); ap.add_argument('--no-upscale', action='store_true')
     ap.add_argument('--steps', type=int, default=24); ap.add_argument('--guidance', type=float, default=3.5)
     ap.add_argument('--seed', type=int, default=1000)
+    ap.add_argument('--trim', type=float, default=0.04, help='доля полей, срезаемых с каждой стороны')
+    ap.add_argument('--first', type=int, default=1, help='с какого номера варианта начинать (новые сиды)')
     ap.add_argument('--wait', type=int, default=0, help='сколько секунд ждать запуска ComfyUI')
     a = ap.parse_args(argv)
     plan = json.loads(Path(a.plan).read_text(encoding='utf-8'))
@@ -126,7 +133,7 @@ def main(argv=None):
         (d / 'prompt.txt').write_text(full + f"\n\n# негатив (Flux dev его не использует): {plan['negative']}\n",
                                       encoding='utf-8')
         w, h = s['size']
-        for v in range(1, a.variants + 1):
+        for v in range(a.first, a.first + a.variants):
             f = d / f'v{v}.png'
             if f.exists():
                 continue
