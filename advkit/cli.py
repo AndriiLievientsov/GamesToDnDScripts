@@ -12,6 +12,8 @@ CMDS = {
     'aurora-schema':  ('advkit.extract.aurora.to_schema', 'готовая выгрузка Aurora → meta.json, items/creatures/areas/names.tsv, summary.md'),
     'llm-digest':     ('advkit.llm.digest', 'выжимки глав моделью (Ollama на ПК или OpenRouter): диалоги → куски → глава'),
     'llm-models':     ('advkit.llm.models', 'модели Ollama и бесплатные OpenRouter; --ping — пробный запрос'),
+    'art-plan':       ('advkit.art.plan', 'места под арты из брю + текст страницы → plan.json (промты пишет Claude)'),
+    'art-gen':        ('advkit.art.gen', 'арты по plan.json через ComfyUI (Flux), варианты и лист-превью'),
     'names-check':    ('advkit.extract.aurora.names_check', 'имена в русском TLK: варианты, согласованность, сверка с глоссарием'),
 }
 def main():
