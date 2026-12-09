@@ -38,7 +38,7 @@ opencv-python-headless; OCR надписей — rapidocr-onnxruntime; ренд�
 | `advkit/icons` | Иконки в таблицу предметов приложения Е (`ins.py`), карточки предметов раздатки (`cards.py`, `hcards.py`) | работает, пути жёсткие |
 | `advkit/bible` | Правка Библии (docx) скриптом без Word: `bible36.py`, `bible37_edit.py` | примеры |
 | `extra/atlas` | Скрипты «Атласа Торила» (интерактивная карта) | отдельный проект |
-| `docs` | `ROADMAP.md`, `SCHEMA.md` (единый формат выгрузки), `WORKFLOW.md` (этапы адаптации), README конвейера Балдура | — |
+| `docs` | `LLM_LOCAL.md` (план: локальная модель Ollama, на потом), `ROADMAP.md`, `SCHEMA.md` (единый формат выгрузки), `WORKFLOW.md` (этапы адаптации), README конвейера Балдура | — |
 
 ## Правила
 
