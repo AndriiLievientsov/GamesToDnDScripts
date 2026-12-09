@@ -8,3 +8,6 @@ _work/
 *.pkl
 *.loca
 .env
+advkit.toml
+*.key
+_llm_cache/

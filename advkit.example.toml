@@ -1,0 +1,19 @@
+# Скопируйте в advkit.toml (рядом с репозиторием или в папке проекта) и поправьте.
+# Ключ OpenRouter сюда НЕ писать: переменная среды OPENROUTER_API_KEY или key_file вне репозитория.
+
+[llm]
+backend = "ollama"                 # ollama | openrouter
+cache_dir = 'D:\Claude\llm_cache'  # общий кэш ответов (пусто — в папке результата)
+temperature = 0.2
+
+[llm.ollama]
+host = "http://localhost:11434"
+model = "qwen3:14b"
+num_ctx = 16384
+chunk_tokens = 9000
+
+[llm.openrouter]
+models = []                        # пусто — выбрать бесплатные автоматически; список: python -m advkit llm-models
+chunk_tokens = 100000
+daily_limit = 50                   # 1000 после разовой покупки кредитов на $10
+key_file = ''                      # например 'D:\Claude\secrets\openrouter.key'

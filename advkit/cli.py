@@ -10,6 +10,8 @@ CMDS = {
     'aurora-extract': ('advkit.extract.aurora.extract_nwn1', 'выгрузка NWN1 (OC/SoU/HotU): диалоги, журнал, предметы, существа, области; RU по strref'),
     'aurora-extras':  ('advkit.extract.aurora.extras_nwn1', 'NWN1: концовки, экраны глав, премиум-модули, где лежат иконки'),
     'aurora-schema':  ('advkit.extract.aurora.to_schema', 'готовая выгрузка Aurora → meta.json, items/creatures/areas/names.tsv, summary.md'),
+    'llm-digest':     ('advkit.llm.digest', 'выжимки глав моделью (Ollama на ПК или OpenRouter): диалоги → куски → глава'),
+    'llm-models':     ('advkit.llm.models', 'модели Ollama и бесплатные OpenRouter; --ping — пробный запрос'),
     'names-check':    ('advkit.extract.aurora.names_check', 'имена в русском TLK: варианты, согласованность, сверка с глоссарием'),
 }
 def main():
