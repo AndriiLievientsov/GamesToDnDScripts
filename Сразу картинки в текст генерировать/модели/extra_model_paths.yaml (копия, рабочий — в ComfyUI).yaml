@@ -1,0 +1,7 @@
+# Общие модели для артов книг (advkit/art); модели AnalogWoods остаются в ComfyUI\models.
+advkit_art:
+    base_path: D:\Claude\AI_models\comfy
+    checkpoints: checkpoints
+    upscale_models: upscale_models
+    diffusion_models: diffusion_models
+    loras: loras
